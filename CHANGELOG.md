@@ -3,6 +3,36 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.47 · 2026-11-23
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.47)
+
+### 新功能
+- **岗位模板**：新建数字员工时可在确认页「选择岗位」，从 11 个岗位模板（产品经理、市场营销、SEO 优化、数据分析、客户支持、软件开发、设计、运营、财务、法务、人力资源）中挑一个，或「参照现有员工」沿用另一名员工的岗位说明与技能。使用后自动填入岗位说明、启用推荐技能，员工会在单聊里向你做自我介绍；卡片上可先看「详情」。已有员工也能在设置的「岗位说明」里「使用岗位模板」，改动保存后下一轮对话即生效，无需重启。
+
+### 改进
+- **推荐技能扩充**：「技能与服务」的推荐技能新增 63 项职能技能，并新增「法务与合规」「人事与招聘」两个分类。
+- **自动安装命令行**：桌面端启动时自动安装 rosterctl 命令行，更新或移动应用后自动修正，不再需要在「在 AI 中使用 Roster」页手动安装。
+
+### 修复
+- **沙箱中的 OpenCode 员工**：开启沙箱后，员工调用 Roster、钉钉、MemoryLake 命令时报找不到地址的问题已修复。
+- **OpenCode 员工少走弯路**：不再反复调用不存在的技能工具，发文件时直接存到工作目录，减少无效的失败步骤。
+- **推荐技能安装**：推荐技能的「已安装」标记更准确；安装推荐技能不再覆盖你自己上传的同名技能；迁移到新电脑后也能正确识别。
+
+---
+
+### New
+- **Role templates**: when you create a digital employee, use "Choose a role" on the confirmation step to pick one of 11 role templates (product manager, marketing, SEO, data analysis, customer support, software development, design, operations, finance, legal, HR), or "Based on an existing employee" to reuse another employee's job description and skills. The job description is filled in, recommended skills are enabled, and the employee introduces itself to you in a direct message; each card has "Details" to preview first. Existing employees can "Use a role template" from the job description in their settings; changes take effect from the next conversation turn after saving, no restart needed.
+
+### Improvements
+- **More recommended skills**: Skills & services adds 63 function-specific recommended skills, with two new categories: "Legal and compliance" and "People and hiring".
+- **Command line installed automatically**: the desktop app now installs the rosterctl command line on startup and repairs it after an update or move, so you no longer need to install it manually from "Use Roster in AI tools".
+
+### Fixes
+- **OpenCode employees in a sandbox**: with the sandbox on, employees no longer fail to find the address when running Roster, DingTalk or MemoryLake commands.
+- **Fewer wasted steps for OpenCode employees**: they no longer keep calling a skill tool that doesn't exist, and save files straight to the working folder when sending them.
+- **Installing recommended skills**: the "Installed" mark for recommended skills is accurate; installing a recommended skill no longer overwrites a skill of the same name you uploaded; recommended skills are recognized after moving to a new computer.
+
 ## 0.1.46 · 2026-11-19
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.46)
