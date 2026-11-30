@@ -3,6 +3,18 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.48 · 2026-11-30
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.48)
+
+### 修复
+- **干完活后不再「没有回复」**：员工被点名做事、动手完成之后（尤其是开了后台任务的长任务），偶尔会以「无需回复」收尾，你什么结果都收不到。现在这种情况下员工会补发一段结果汇总：做成了什么、没做成什么、卡在哪里。
+
+---
+
+### Fixes
+- **No more silence after the work is done**: when you asked an employee to do something and it finished the work (especially long tasks that run in the background), it could occasionally end the turn with "no reply needed" and you got no result at all. It now follows up with a summary of what was done, what wasn't, and where it got stuck.
+
 ## 0.1.47 · 2026-11-23
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.47)
