@@ -3,6 +3,20 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.49 · 2026-12-02
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.49)
+
+### 改进
+- **新的 Roster 标志**：应用图标、托盘与菜单栏图标、启动页和控制台里的标志都换成了新的 Roster 标志；总览页的 Roster 小形象也一起换了新造型。
+- **「全部放行」也对 AI 工具建的自动任务生效**：员工开了「全部放行」后，通过 rosterctl 让 AI 编程工具建的自动任务，也可以设置任务权限和工作目录，没指定权限时按主管交代运行，不再只能只读、动手就被拦。收到消息时触发的任务仍是只读；汇报对象和对外动作仍需你在界面里设置。没开「全部放行」的员工不受影响。
+
+---
+
+### Improvements
+- **New Roster logo**: the app icon, tray and menu-bar icons, the loading screen and the logo in the console now use the new Roster logo, and the Roster character on the overview page has the matching new shape.
+- **"Allow everything" now covers scheduled tasks created by AI tools**: when an employee has "Allow everything" on, scheduled tasks that an AI coding tool creates through rosterctl can now set their access and working directory, and run on the manager's behalf when no access is given — instead of always running read-only and getting blocked as soon as they try to act. Tasks triggered by incoming messages stay read-only, and who a task reports to and its outbound actions still have to be set by you in the app. Employees without "Allow everything" are unaffected.
+
 ## 0.1.48 · 2026-11-30
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.48)
