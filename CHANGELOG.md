@@ -3,6 +3,24 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.52 · 2026-12-03
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.52)
+
+### 新功能
+- **技能可以在你的电脑上直接运行**：技能库里的技能可以声明「在本机运行」，用来操作这台电脑上的程序（例如控制已登录的浏览器）。添加或更新这类技能时，审核面板会显示「在本机运行」，请确认脚本可信后再添加；它只在你交代的工作中可用，同事发起的不行。
+
+### 改进
+- **MCP 工具「以后放行」一次放开整个服务**：在员工「权限」页对被拦的 MCP 工具点「以后放行」，现在会放开这个服务下的全部工具（例如整个 Playwright 浏览器），不用再一个工具一个工具地放。已经放行过的单个工具不受影响。
+
+---
+
+### New
+- **Skills can run directly on your computer**: skills in the skill library can now declare that they run on this computer, so they can operate programs here (for example, a signed-in browser). When you add or update such a skill, the review panel shows "Runs on this computer"; add it only if you trust the script. It is available only in work you assign, not in requests from colleagues.
+
+### Improvements
+- **"Always allow" on an MCP tool now covers the whole service**: on an employee's Permissions tab, choosing "Always allow" for a blocked MCP tool now allows every tool from that service (for example, the whole Playwright browser) instead of one tool at a time. Tools you already allowed individually are unaffected.
+
 ## 0.1.51 · 2026-12-03
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.51)
