@@ -3,6 +3,18 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.50 · 2026-12-02
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.50)
+
+### 新功能
+- **AI 工具能为员工登记工作文件夹**：员工开了「全部放行」后，AI 编程工具可以通过 rosterctl 查看并登记这名员工的工作文件夹，自动任务的工作文件夹也可以直接写路径。这样 AI 能从头到尾把一个定时任务搭好，不用你先去员工设置里登记文件夹。移除工作文件夹、更换默认文件夹仍需你在员工设置里操作；没开「全部放行」的员工不受影响。
+
+---
+
+### New
+- **AI tools can register working folders for an employee**: when an employee has "Allow everything" on, an AI coding tool can now list and register that employee's working folders through rosterctl, and a scheduled task's working folder can be given as a path. This lets the AI set up a scheduled task end to end, without you registering the folder in the employee's settings first. Removing a working folder or changing the default folder is still done by you in the employee's settings. Employees without "Allow everything" are unaffected.
+
 ## 0.1.49 · 2026-12-02
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.49)
