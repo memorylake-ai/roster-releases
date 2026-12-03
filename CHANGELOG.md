@@ -3,6 +3,24 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.51 · 2026-12-03
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.51)
+
+### 新功能
+- **「全部放行」的员工能用你本机配置的 MCP 工具**：员工开了「全部放行」后，按你交代运行的对话和定时任务，现在也能用你在本机配置的 MCP 工具（例如 Playwright 浏览器），无人值守的定时任务也能操作浏览器。与员工已接入的同一服务照旧不让用；没开「全部放行」的员工不受影响。
+
+### 修复
+- **Windows 上同时修改两个自动任务时，其中一个可能被误判为损坏**：之前在 Windows 上同时修改两个自动任务，其中一个可能被当成损坏的文件隔离，随后报「不存在」。现在不会再误判，只有内容确实无法读取解析的任务才会被隔离。
+
+---
+
+### New
+- **Employees with "Allow everything" can use the MCP tools configured on your computer**: when an employee has "Allow everything" on, conversations and scheduled tasks that run on your instructions can now use the MCP tools you have configured locally (for example, the Playwright browser), so unattended scheduled tasks can operate a browser too. A service the employee is already connected to is still blocked, and employees without "Allow everything" are unaffected.
+
+### Fixes
+- **On Windows, editing two automated tasks at the same time could mark one as broken**: previously, editing two automated tasks at once on Windows could set one of them aside as a broken file, after which it was reported as "not found". This no longer happens; only a task whose content genuinely cannot be parsed is set aside.
+
 ## 0.1.50 · 2026-12-02
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.50)
