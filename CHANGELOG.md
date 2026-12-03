@@ -3,6 +3,19 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.53 · 2026-12-03
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.53)
+
+### 新功能
+- **开了「全部放行」的员工，AI 工具能自己导入技能、接入外部服务**：在 Claude Code、Codex 等 AI 工具里用 Roster 时，AI 现在可以为开了「全部放行」的员工从技能库导入技能（压缩包、技能文件夹或推荐技能），接入并管理外部服务（推荐服务或自定义服务、确认工具档位、启停、移除），不用再交回给你在控制台里操作。只有填写凭据、在浏览器里登录授权，以及会影响到其他未开「全部放行」的员工正在用的技能或服务时，才需要你来做。
+
+---
+
+### New
+- **AI tools can import skills and connect external services for employees with "Allow everything" on**: when you use Roster from Claude Code, Codex or another AI tool, the AI can now import skills from the skill library (a zip, a skill folder or a recommended skill) and connect and manage external services (recommended or custom, confirming tool tiers, turning them on or off, removing them) for employees that have "Allow everything" turned on, instead of handing it back to you in the app. You only step in to enter credentials, sign in through the browser, or when a change would affect skills or services used by other employees that don't have "Allow everything" on.
+
+
 ## 0.1.52 · 2026-12-03
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.52)
