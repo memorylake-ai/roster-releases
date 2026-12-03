@@ -15,7 +15,6 @@ Roster 数字员工桌面客户端的历次更新，最新的在最上面。已�
 ### New
 - **AI tools can import skills and connect external services for employees with "Allow everything" on**: when you use Roster from Claude Code, Codex or another AI tool, the AI can now import skills from the skill library (a zip, a skill folder or a recommended skill) and connect and manage external services (recommended or custom, confirming tool tiers, turning them on or off, removing them) for employees that have "Allow everything" turned on, instead of handing it back to you in the app. You only step in to enter credentials, sign in through the browser, or when a change would affect skills or services used by other employees that don't have "Allow everything" on.
 
-
 ## 0.1.52 · 2026-12-03
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.52)
