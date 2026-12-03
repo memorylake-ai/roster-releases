@@ -3,6 +3,24 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.54 · 2026-12-04
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.54)
+
+### 新功能
+- **主管交代的工作可以直接连接数据库、Redis、SSH 等服务**：大脑为 Claude 的员工，在「设置 → 主管」里多了「允许主管的工作直连网络」开关。打开后，你交代的工作（你发的消息、按你的交代运行的任务）可以直接连接数据库、Redis、SSH 这类服务；未开启时这类连接会失败，只有网页请求可以正常发出。文件的读写范围不变，同事发起的工作不受影响。开关默认关闭，目前在 macOS 上生效。
+
+### 改进
+- **自动任务详情更好读、结果可一键复制**：「最近运行」展开后多了「复制结果」按钮，一键复制这次运行的产出；「要做的事」超过 6 行时默认收起，点标题右边的「展开」查看全文。
+
+---
+
+### New
+- **Work the manager asks for can connect directly to databases, Redis, SSH and similar services**: employees using the Claude brain have a new switch under Settings → Manager, "Allow the manager's work to connect directly". When it is on, work you ask for (your messages and the tasks that run on your instructions) can connect directly to databases, Redis, SSH and similar services; when it is off, those connections fail and only web requests go through. File access stays the same, and work requested by colleagues is not affected. The switch is off by default and currently takes effect on macOS.
+
+### Improvements
+- **Scheduled task details are easier to read, and results copy in one click**: an expanded run under "Recent runs" now has a "Copy result" button that copies that run's output; "Instructions" longer than 6 lines are collapsed by default, with "Show all" next to the heading.
+
 ## 0.1.53 · 2026-12-03
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.53)
