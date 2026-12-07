@@ -3,6 +3,18 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.56 · 2026-12-08
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.56)
+
+### 新功能
+- **自动任务可以在「有变化时」运行**：新建或编辑自动任务时，触发方式多了「有变化时」。员工按你设的间隔检查任务的工作目录，出现新的代码提交（可指定分支）或新文件（可按文件名筛选，如 *.pdf）时才运行；没有变化时不运行，也不消耗用量，短时间内的多个变化合并为一次运行。此类任务以只读方式运行，不修改文件，结论发送给「汇报给」中的对象。自动任务列表上方新增「正在盯着」，可以看到检查是否正常、上次检查时间和已处理的变化数，并随时暂停或恢复；恢复后会补上暂停期间的变化。也可以直接在对话里对员工说「帮我盯着这个目录，有变化就……」来建立。
+
+---
+
+### New
+- **Automated tasks can run "On changes"**: when you create or edit an automated task there is a new trigger, "On changes". The employee checks the task's working directory at the interval you choose and runs only when there are new commits (optionally on a branch you name) or new files (optionally filtered by file name, e.g. *.pdf). Nothing runs and no usage is consumed when nothing changed, and changes close together are handled in one run. These tasks run read-only: they do not change files, and they send their conclusion to the recipient under Report to. A new "Watching" section above the task list shows whether each check is healthy, when it last ran and how many changes it has handled, and lets you pause or resume at any time; after resuming, changes from the paused period are picked up. You can also set one up in chat by asking the employee to keep an eye on a directory and do something when it changes.
+
 ## 0.1.55 · 2026-12-07
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.55)
