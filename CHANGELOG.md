@@ -3,6 +3,32 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.55 · 2026-12-07
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.55)
+
+### 新功能
+- **换机迁移可以带走员工依赖的本机文件**：导出时多了「依赖的本机文件」一节，列出员工的定时任务、岗位说明、工作文件夹引用到的本机文件和文件夹。勾选的内容会放进迁移包，导入时放到新电脑上对应的位置；新电脑上已有的不会被覆盖。默认不勾选，隐藏目录、系统目录和应用数据目录不会列出。
+- **主管交代的工作可以不受沙箱限制**：「设置 → 主管」里多了「主管的工作不受沙箱限制」开关。打开后，你交代的工作（你发的消息、按你的交代运行的任务）直接在这台电脑上运行，可以控制 Chrome 等其他应用、打开程序、读写任意文件、直连网络；其他人发起的对话与任务不受影响。开关默认关闭，仅在信任主管并且需要这些能力时开启；在 macOS 上生效。
+
+### 改进
+- **MemoryLake API Key 不再随迁移包带走**：换机迁移导出的包里不再包含 MemoryLake API Key，导入后请在新电脑上重新填入；之前导出的迁移包仍可正常导入。
+
+### 修复
+- **员工查看进程不再被误记为「权限拦下」**：员工运行 ps、top 这类命令失败时，之前会被记成权限被拦下，任务其余步骤都完成了也显示失败。现在不再这样记录，员工会改用其他方式查看进程和端口。
+
+---
+
+### New
+- **Migration can carry the local files an employee depends on**: export now has a "Local files this employee depends on" section listing the local files and folders that the employee's scheduled tasks, role description and work folders refer to. Selected items are copied into the package and placed at the matching location on the new computer; anything that already exists there is not overwritten. Nothing is selected by default, and hidden, system and app data folders are not listed.
+- **Work the manager asks for can run without the sandbox**: there is a new switch under Settings → Manager, "Run the manager's work without the sandbox". When it is on, work you ask for (your messages and the tasks that run on your instructions) runs directly on this computer: it can control other apps such as Chrome, open programs, read and write any file, and connect directly to the network. Conversations and tasks started by other people are not affected. The switch is off by default; turn it on only if you trust the manager and need these abilities. It takes effect on macOS.
+
+### Improvements
+- **The MemoryLake API key is no longer included in migration packages**: packages exported for moving to a new computer no longer contain the MemoryLake API key; enter it again on the new computer after importing. Packages exported earlier still import normally.
+
+### Fixes
+- **Checking processes is no longer recorded as "blocked by permissions"**: when an employee ran commands such as ps or top and they failed, the run used to be recorded as blocked and shown as failed even though every other step had finished. This is no longer recorded that way, and employees now use other ways to check processes and ports.
+
 ## 0.1.54 · 2026-12-04
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.54)
