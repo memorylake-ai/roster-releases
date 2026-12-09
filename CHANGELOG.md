@@ -3,6 +3,26 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.57 · 2026-12-09
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.57)
+
+### 改进
+- **主管设定的自动任务可以按任务要求部署上线**：之前自动任务运行时一律不部署，任务说明里写明要上线的任务也只能汇报「待上线」。现在按主管交代运行的自动任务，在任务明确要求时会按任务写的步骤与检查完成部署，并在汇报里写清部署了什么、到哪个环境；任务没有要求的不会顺手部署。设为「只读」的任务照旧不部署，员工「权限」页的设置照旧生效。
+- **侧栏「自动任务」后面显示任务数**：有任务正在运行时显示正在运行的个数，否则显示启用的任务总数；原来的失败数角标不再显示在侧栏。
+
+### 修复
+- **「正在盯着」现在能显示运行中**：0.1.56 里「有变化时」触发的任务正在运行时，「正在盯着」列表不显示运行中（任务本身照常运行），现已修复；状态文字过长时不再压到右侧的计数上。
+
+---
+
+### Improvements
+- **Automated tasks set by the supervisor can deploy when the task asks for it**: automated tasks used to never deploy, so a task whose instructions included going live could only report "waiting to ship". Now a task that runs as the supervisor instructed will carry out a deployment when its instructions explicitly ask for one, following the steps and checks written in the task, and its report states what was deployed and to which environment. It will not deploy on its own initiative. Tasks set to Read-only still never deploy, and the employee's Permissions settings still apply.
+- **The sidebar shows a count next to Automations**: the number of running tasks while any task is running, otherwise the number of enabled tasks. The failed-task badge no longer appears in the sidebar.
+
+### Fixes
+- **"Watching" now shows running tasks**: in 0.1.56 an "On changes" task that was running did not show as running in the Watching list (the task itself ran normally). This is fixed, and long status text no longer overlaps the count on the right.
+
 ## 0.1.56 · 2026-12-08
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.56)
