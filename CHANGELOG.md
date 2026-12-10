@@ -3,6 +3,28 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.58 · 2026-12-10
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.58)
+
+### 新功能
+- **大脑可以选用本机自己装的 OpenCode**：随客户端打包的 OpenCode 现在标「内置」；本机另外装了 OpenCode 时，「大脑」页会多一张「自行安装」的卡，显示版本、路径和选用方法。新建员工或在员工设置里选择大脑时，可以在「OpenCode 内置」和自己装的「OpenCode」之间选择，两者共用默认模型。
+- **「有变化时」运行的自动任务可以不只读**：任务表单的「权限」一栏现在可选「只读」「可修改文件」或「与主管交代的任务相同」，默认仍是只读。选择非只读时会提示风险：提交说明和文件名由他人填写，请仅在信任能向该目录提交代码或放入文件的人时选择。在对话中创建的任务、「收到消息时」触发的任务仍以只读方式运行。
+
+### 修复
+- **自动任务模板跟随界面语言**：英文、繁体界面里「从模板填入」的模板名称与说明不再显示简体中文，选模板后填入的任务名称也跟随界面语言。
+- **员工设置页的内置能力跟随界面语言**：英文、繁体界面里内置能力与审批配置项（如「汇报工作进度」「审批等待秒数」）的名称与说明不再显示简体中文。
+
+---
+
+### New
+- **Use your own installed OpenCode as a brain**: the OpenCode bundled with the app is now labeled Built-in. If you have also installed OpenCode on this computer yourself, the Brains page shows an extra Self-installed card with its version, path and how to choose it. When creating an employee or changing the brain in an employee's settings, you can pick either the built-in OpenCode or your own; both share the same default model.
+- **"On changes" automations no longer have to be read-only**: the Access field in the task form now offers Read-only, Can edit files, or Same as tasks the manager assigns; the default is still Read-only. Choosing anything other than Read-only shows a warning: commit messages and file names are written by other people, so only choose it if you trust everyone who can commit code or add files to that folder. Tasks created in chat and "On messages" tasks still run read-only.
+
+### Fixes
+- **Automation templates follow the interface language**: in the English and Traditional Chinese interfaces, template names and descriptions under "Fill from template" no longer appear in Simplified Chinese, and the task name filled in from a template follows the interface language too.
+- **Built-in capabilities in employee settings follow the interface language**: in the English and Traditional Chinese interfaces, the names and descriptions of built-in capabilities and approval settings (such as reporting work progress or the approval wait time) no longer appear in Simplified Chinese.
+
 ## 0.1.57 · 2026-12-09
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.57)
