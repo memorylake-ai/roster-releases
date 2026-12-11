@@ -3,6 +3,18 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.59 · 2026-12-12
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.59)
+
+### 改进
+- **自动任务详情里「要做的事」收起时只显示一行**：一行放不下的提示词（有换行或较长）默认只露一行、末尾省略号，点「展开」看全文；短提示词照常完整显示，下面的「最近运行」不用再往下滚就能看到。
+
+---
+
+### Improvements
+- **Instructions in automation details collapse to one line**: instructions that don't fit on one line (multi-line or long) now show a single line ending in an ellipsis by default; click Show all to read the full text. Short instructions still show in full, so Recent runs below is visible without scrolling.
+
 ## 0.1.58 · 2026-12-10
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.58)
