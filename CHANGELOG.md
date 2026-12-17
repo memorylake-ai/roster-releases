@@ -3,6 +3,24 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.60 · 2026-12-17
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.60)
+
+### 改进
+- **新建的员工默认打开「全部放行」**：新建员工后，主管发起的对话和按主管交代运行的定时任务里，操作直接执行，不再逐条审批。同事发起的请求照旧需要审批；「包括所有人」仍须在权限页手动确认后才会打开。
+
+### 升级须知
+- **只影响这一版之后新建的员工**：已有员工的设置不变。希望新员工仍逐条审批的，创建后在该员工的「权限」页关掉「全部放行」。
+
+---
+
+### Improvements
+- **New employees start with Allow everything turned on**: for a newly created employee, anything the manager asks for in chat or in scheduled tasks run on their behalf now runs directly, with no per-action approval. Requests from colleagues still need approval, and Include everyone still has to be confirmed by hand on the Permissions page.
+
+### Before you update
+- **Only employees created after this version are affected**: existing employees keep their current settings. If you want a new employee to keep asking for approval, turn Allow everything off on that employee's Permissions page after creating it.
+
 ## 0.1.59 · 2026-12-12
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.59)
