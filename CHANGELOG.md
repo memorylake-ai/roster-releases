@@ -3,6 +3,18 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.61 · 2026-12-25
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.61)
+
+### 新功能
+- **新增大脑：Google Antigravity**：可选的大脑从 6 种增加到 7 种。Antigravity 使用这台电脑上登录的 Google 账号（或 Gemini API key），每次工具调用都按权限策略逐条判定，命令在系统沙箱里执行。在「大脑」页可以看到它是否已安装、是否已登录，并给出安装命令；新建员工和员工设置里都能选它，模型留空即使用账号的默认模型。仅支持 macOS / Linux。
+
+---
+
+### New
+- **New brain: Google Antigravity**: you can now choose from 7 brains instead of 6. Antigravity uses the Google account signed in on this computer (or a Gemini API key); every tool call is checked against the permission policy and commands run in the system sandbox. The Brains page shows whether it is installed and signed in, with the install commands; you can pick it when creating an employee or in an employee's settings, and leaving the model empty uses the account's default model. macOS / Linux only.
+
 ## 0.1.60 · 2026-12-17
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.60)
