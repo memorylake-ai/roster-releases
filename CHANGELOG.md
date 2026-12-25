@@ -3,6 +3,18 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.62 · 2026-12-26
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.62)
+
+### 改进
+- **Claude Code 大脑可以选新一代模型**：员工设置的模型菜单里新增 claude-opus-5-6、claude-fable-5-2、claude-sonnet-5-6，「大脑」页「设置模型」的输入建议同步更新。已经选好的模型不会变。
+
+---
+
+### Improvements
+- **Newer models for the Claude Code brain**: the model menu in an employee's settings now lists claude-opus-5-6, claude-fable-5-2 and claude-sonnet-5-6, and the suggestions in the model dialog on the Brains page are updated to match. Models you have already chosen stay as they are.
+
 ## 0.1.61 · 2026-12-25
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.61)
