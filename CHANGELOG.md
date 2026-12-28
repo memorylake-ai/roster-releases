@@ -3,6 +3,18 @@
 Every release of the Roster desktop app, newest first. Installed apps update themselves; downloads are on the [README](README.md).
 Roster 数字员工桌面客户端的历次更新，最新的在最上面。已安装的客户端会自动更新；下载见 [README](README.md)。
 
+## 0.1.63 · 2026-12-29
+
+[Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.63)
+
+### 改进
+- **自动任务最短可以每 1 分钟运行一次**：之前两次运行至少隔 10 分钟。现在自动任务的「频率」选「间隔」时最短可填 1 分钟，「自定义」的 cron 表达式也可以写到每分钟一次。同一个任务同时只运行一次，上一次没结束时，到点的会排队。每次运行都会调用一次大脑，间隔越短用量越多，请按需要设置。已有的任务不变。
+
+---
+
+### Improvements
+- **Automated tasks can now run as often as every minute**: runs used to be at least 10 minutes apart. With Frequency set to Interval you can now enter as little as 1 minute, and a Custom cron expression can also run every minute. A task never overlaps itself: if a run is still going when the next one is due, the next one waits in line. Every run calls the brain once, so shorter intervals use more of your model quota. Existing tasks stay as they are.
+
 ## 0.1.62 · 2026-12-26
 
 [Release](https://github.com/memorylake-ai/roster-releases/releases/tag/v0.1.62)
